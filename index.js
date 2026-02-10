@@ -36,7 +36,7 @@ app.get('/test-db', async (req, res) => {
 // CARGAR RUTAS
 const UserRoutes = require("./routes/user");
 //hacer las demas rutas
-app.use("/api",UserRoutes);
+app.use("/api/users",UserRoutes);
 
 // PONER SERVIDOR A ESCUCHAR
 
