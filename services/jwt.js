@@ -6,7 +6,7 @@ const moment = require("moment");
 const secret="CLAVE_SECRETA_para_la_barber_1999";
 
 //crear funcion para generar token
-exports.createToken = (user) => {
+const createToken = (user) => {
     const payload = {
         id: user.id,
         name: user.name,
@@ -20,3 +20,4 @@ exports.createToken = (user) => {
     return jwt.encode(payload, secret);
 }
 
+module.exports = {secret, createToken}

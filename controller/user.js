@@ -95,6 +95,7 @@ const login = async (req, res) => {
 const pruebaUser = (req, res) => {
   return res.status(200).send({
     message: "mensaje de prueba",
+    usuario: req.user,
   });
 };
 
